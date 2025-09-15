@@ -1,0 +1,11 @@
+C:\Users\Admin.erp61\source\repos\LandPandaWebApi\LandPandaWebBL\bin\Debug\net8.0\LandPandaWebBL.deps.json
+C:\Users\Admin.erp61\source\repos\LandPandaWebApi\LandPandaWebBL\bin\Debug\net8.0\LandPandaWebBL.dll
+C:\Users\Admin.erp61\source\repos\LandPandaWebApi\LandPandaWebBL\bin\Debug\net8.0\LandPandaWebBL.pdb
+C:\Users\Admin.erp61\source\repos\LandPandaWebApi\LandPandaWebBL\obj\Debug\net8.0\LandPandaWebBL.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Admin.erp61\source\repos\LandPandaWebApi\LandPandaWebBL\obj\Debug\net8.0\LandPandaWebBL.AssemblyInfoInputs.cache
+C:\Users\Admin.erp61\source\repos\LandPandaWebApi\LandPandaWebBL\obj\Debug\net8.0\LandPandaWebBL.AssemblyInfo.cs
+C:\Users\Admin.erp61\source\repos\LandPandaWebApi\LandPandaWebBL\obj\Debug\net8.0\LandPandaWebBL.csproj.CoreCompileInputs.cache
+C:\Users\Admin.erp61\source\repos\LandPandaWebApi\LandPandaWebBL\obj\Debug\net8.0\LandPandaWebBL.dll
+C:\Users\Admin.erp61\source\repos\LandPandaWebApi\LandPandaWebBL\obj\Debug\net8.0\refint\LandPandaWebBL.dll
+C:\Users\Admin.erp61\source\repos\LandPandaWebApi\LandPandaWebBL\obj\Debug\net8.0\LandPandaWebBL.pdb
+C:\Users\Admin.erp61\source\repos\LandPandaWebApi\LandPandaWebBL\obj\Debug\net8.0\ref\LandPandaWebBL.dll
